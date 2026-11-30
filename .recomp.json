@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Lightning Returns: Final Fantasy XIII",
+  "wikidata": "Q2155150",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": { "serial": "345350" },
+  "project": "Lightning Returns Recompiled",
+  "status": "in-progress",
+  "targets": ["Windows"],
+  "toolchain": "XRC",
+  "approach": "Static recompilation of the 32-bit Steam executable to C, Direct3D 9 translated to Vulkan",
+  "maintainers": [{ "name": "finalpantasy", "link": "https://github.com/finalpantasy" }],
+  "notes": "Builds from your own Steam copy; no prebuilt release. SMAA, 60 FPS, shadow and frame-pacing fixes, an in-game settings menu. Frame rates above 60 not yet tested in battles or cutscenes."
+}
